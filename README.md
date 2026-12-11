@@ -18,11 +18,6 @@ The robot uses an MPU6050 motion sensor to estimate its tilt and a PID controlle
 
 The exhibition demonstration video is available at [`demo/iron-pulse-exhibition-demo.mp4`](demo/iron-pulse-exhibition-demo.mp4).
 
-## Project photos
-
-![IRON PULSE robot – front view](images/robot-front-view.jpg)
-
-![IRON PULSE robot – close-up](images/robot-close-up.jpg)
 
 ## Hardware
 
